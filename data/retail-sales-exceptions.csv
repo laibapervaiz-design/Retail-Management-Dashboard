@@ -1,0 +1,11 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+ORD-0018,invalid-date,West,Home,6,80,53.24,0
+ORD-0137,invalid-date,South,Electronics,2,250,129.29,0
+ORD-0154,invalid-date,South,Home,6,900,409.43,0
+ORD-0069,invalid-date,West,Office,5,80,61.05,0
+ORD-0001,invalid-date,West,Accessories,6,250,180.38,0
+ORD-0035,invalid-date,West,Home,5,900,558.07,0
+ORD-0052,invalid-date,East,Electronics,8,250,151.36,1
+ORD-0086,invalid-date,East,Accessories,2,,95.37,0
+ORD-0103,invalid-date,North,Accessories,1,80,40.08,0
+ORD-0120,invalid-date,South,Office,5,900,668.43,0
